@@ -1,0 +1,207 @@
+.game-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.game-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #1a1a2e;
+}
+
+/* Score Board */
+.score-board {
+  margin-bottom: 1.5rem;
+}
+
+.score-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  background: #f0f4ff;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 2px solid #d0d8f0;
+}
+
+.score-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+  font-weight: 600;
+}
+
+.score-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+/* Countdown */
+.countdown-display {
+  margin: 2rem 0;
+  animation: fadeIn 0.3s ease;
+}
+
+.countdown-text {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #e63946;
+  animation: pulse 0.8s ease-in-out infinite;
+}
+
+/* Game Info */
+.game-info {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.info-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #666;
+  font-weight: 600;
+}
+
+.info-value {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.timer {
+  color: #2a9d8f;
+}
+
+.timer-warning {
+  color: #e63946;
+  animation: pulse 0.5s ease-in-out infinite;
+}
+
+.clicks-count {
+  color: #457b9d;
+}
+
+/* Result */
+.result-display {
+  margin: 1.5rem 0;
+  animation: fadeIn 0.4s ease;
+}
+
+.result-text {
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.new-record {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e9c46a;
+  animation: bounce 0.6s ease;
+}
+
+/* Welcome */
+.welcome-message {
+  margin: 1.5rem 0;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Start Button */
+.btn-start {
+  padding: 0.9rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-width: 160px;
+  background: #2a9d8f;
+  color: white;
+  margin-bottom: 1.2rem;
+}
+
+.btn-start:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-start:not(:disabled):hover {
+  background: #238a7e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-start:not(:disabled):active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Click Area */
+.click-area {
+  width: 100%;
+  min-height: 200px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: white;
+  background: #ccc;
+  user-select: none;
+  transition: background 0.15s ease, transform 0.08s ease, box-shadow 0.15s ease;
+}
+
+.click-area-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.click-area-active {
+  background: #e63946;
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(230, 57, 70, 0.35);
+}
+
+.click-area-active:hover {
+  background: #d32f3c;
+}
+
+.click-area-active:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 8px rgba(230, 57, 70, 0.3);
+}
+
+/* Animations */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0% { transform: scale(0.8); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
